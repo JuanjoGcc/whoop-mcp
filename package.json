@@ -1,0 +1,18 @@
+{
+  "name": "mcp-whoop-openclaw",
+  "version": "1.0.0",
+  "description": "MCP server for Whoop data via backend proxy",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "start:http": "MCP_MODE=http node src/server.js",
+    "dev:http": "MCP_MODE=http node --watch src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1"
+  }
+}
